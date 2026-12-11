@@ -10,6 +10,16 @@ providers. It is an app with a Helm chart. It is also the example of a gateway. 
 for a gateway are in `CONTRACT.md` of
 [`swf-modulair-manager`](https://github.com/GovChat-NL/swf-modulair-manager).
 
+This is one of five repositories that belong together:
+
+| Repository | Function |
+|---|---|
+| [`swf-modulair-kern`](https://github.com/GovChat-NL/swf-modulair-kern) | The basic chat. |
+| [`swf-modulair-app-time`](https://github.com/GovChat-NL/swf-modulair-app-time) | The trial app, and the example of an app. |
+| **`swf-modulair-gateway-litellm`** | The LiteLLM gateway (optional), and the example of a gateway (this repository). |
+| [`swf-modulair-manager`](https://github.com/GovChat-NL/swf-modulair-manager) | The `govchat` command, and the rules for an app. |
+| [`swf-modulair-deploy-template`](https://github.com/GovChat-NL/swf-modulair-deploy-template) | The start point for the deploy repository of an organisation. |
+
 Add it to an environment of a deploy repository:
 
 ```sh
